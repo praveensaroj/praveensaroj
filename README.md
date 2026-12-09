@@ -1,158 +1,119 @@
-# Hi, I'm Praveen 👋
+Hi, I'm Praveen Saroj 👋
 
-### Data Analyst | SQL | Excel | Power BI | Python
+Entry-Level Data Analyst | SQL | Excel | Power BI | Python
 
-I’m a **Data Analyst focused on turning raw data into actionable business insights** using SQL, Excel, Power BI, and Python.
+I turn raw data into meaningful insights through data cleaning, analysis, SQL queries and interactive dashboards.
 
-My projects focus on **data cleaning, exploratory analysis, customer behavior, KPI analysis, business performance, and data visualization**.
+I bring 5+ years of experience in government digital operations, data handling, record verification and reporting, alongside hands-on experience building analytics projects.
 
-## 🛠️ Skills
+Currently pursuing B.Sc. Mathematics & Physics, expected 2027.
 
-### Data Analysis
-
-* Data Cleaning & Transformation
-* Exploratory Data Analysis
-* Business Analysis
-* KPI Analysis
-* Customer & Sales Analysis
-* Data Visualization
-* Business Insights & Recommendations
-
-### SQL
-
-* PostgreSQL
-* JOINs
-* GROUP BY & Aggregations
-* CASE Statements
-* CTEs
-* Filtering & Sorting
-* Business Analysis Queries
-
-### Excel & Power Query
-
-* Pivot Tables
-* XLOOKUP
-* Conditional Formatting
-* Data Validation
-* Dashboard Development
-* Data Cleaning
-* Power Query
-
-### Power BI
-
-* Data Modeling
-* DAX Measures
-* KPI Cards
-* Interactive Dashboards
-* Tooltips
-* Data Visualization
-* Business Storytelling
-
-### Python
-
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Exploratory Data Analysis
-* Customer Segmentation
-* RFM Analysis
-* Cohort Analysis
-
-## Featured Projects
-
-### 🛒 Online Retail II: Customer Behavior, RFM & Retention Analysis
-
-**Python | Pandas | NumPy | Matplotlib | Seaborn**
-
-Analyzed two years of transactional data to understand sales performance, customer purchasing behavior, customer value, RFM segments, repeat purchasing, and cohort retention.
-
-**Key analysis:**
-
-* Analyzed 1M+ transaction records
-* Performed data cleaning and feature engineering
-* Conducted customer-level revenue and purchase analysis
-* Built RFM customer segments
-* Analyzed repeat purchasing and cohort retention
-* Identified high-value At-Risk and one-time customer opportunities
-* Translated findings into actionable business recommendations
-
-**Key findings:**
-
-* Champions represented approximately 21.85% of customers and contributed approximately 68% of customer-level RFM revenue
-* 27.74% of customers made only one purchase
-* At-Risk customers represented 621 customers and approximately £1.52M in historical revenue
-* 72.26% of customers made more than one purchase
-
-[View Project →](https://github.com/praveensaroj/online-retail-ii-rfm-analysis)
+Open to: Data Analyst | Junior Data Analyst | Reporting Analyst | MIS Analyst | BI Analyst | Analytics Internships
 
 ---
 
-### 🛍️ Olist E-Commerce Sales & Customer Experience Analysis
+Technical Skills
 
-**PostgreSQL | Power BI | DAX**
-
-Analyzed a large Brazilian e-commerce dataset to understand sales performance, customer experience, order trends, delivery performance, and business KPIs.
-
-**Focus:** E-Commerce Analytics | SQL | Power BI | DAX | Customer Experience
-
-[View Project →](https://github.com/praveensaroj/olist-ecommerce-analysis)
+- Excel: PivotTables, XLOOKUP, Power Query, Slicers, Data Cleaning
+- SQL: PostgreSQL, JOINs, GROUP BY, CASE, Aggregations
+- Power BI: DAX, Data Modeling, KPI Reporting, Interactive Dashboards
+- Python: Pandas, NumPy
+- Other Tools: Jupyter Notebook, VS Code, GitHub
 
 ---
 
-### 👥 HR Employee Attrition Analysis
+Featured Projects
 
-**Power BI | DAX**
+1. Online Retail II | Python
 
-Built an interactive HR analytics dashboard to analyze employee attrition across departments, demographics, job roles, and workforce characteristics.
+- Analyzed 1,067,371 transactions and 5,862 customers after cleaning.
+- Performed RFM segmentation and cohort analysis.
+- Identified 621 At-Risk customers associated with approximately £1.52M historical revenue.
 
-**Focus:** Attrition Analysis | HR Analytics | KPI Reporting | DAX | Data Visualization
+Tools: Python, Pandas, NumPy
 
-[View Project →](https://github.com/praveensaroj/HR-Employee-Attrition-Analysis-PowerBI)
+"View Project" (https://github.com/praveensaroj/online-retail-ii-rfm-analysis)
+
+2. Olist E-Commerce Analysis | PostgreSQL & Power BI
+
+- Analyzed approximately 100K orders across 8 relational tables.
+- Used 25+ SQL queries and built 2 interactive dashboard pages.
+- Analyzed R$16.01M revenue, customer retention and delivery performance.
+- Identified a 3.03% repeat purchase rate.
+
+Tools: PostgreSQL, SQL, Power BI, DAX
+
+"View Project" (https://github.com/praveensaroj/olist-ecommerce-analysis)
+
+3. HR Employee Attrition Analysis | Power BI
+
+- Analyzed 1,470 employee records and 237 attrition cases.
+- Developed a two-page interactive dashboard.
+- Created 7 DAX measures and 9 visualizations.
+- Investigated attrition patterns across departments, age groups, job roles and overtime.
+
+Tools: Power BI, DAX, Power Query
+
+"View Project" (https://github.com/praveensaroj/HR-Employee-Attrition-Analysis-PowerBI)
+
+4. Bank Marketing Campaign Analysis | PostgreSQL
+
+- Analyzed customer and marketing campaign data.
+- Used SQL joins, aggregation, CASE statements and segmentation.
+- Investigated campaign conversion patterns and customer behavior.
+
+Tools: PostgreSQL, SQL
+
+"View Project" (https://github.com/praveensaroj/bank-marketing-sql-analysis)
+
+5. Superstore Sales Analysis | Excel
+
+- Analyzed 9,994 sales records.
+- Built a one-page dashboard using 13 PivotTables, 5 charts and 2 slicers.
+- Investigated sales, discounts and profitability.
+
+Tools: Microsoft Excel, Power Query
+
+"View Project" (https://github.com/praveensaroj/superstore-sales-analysis)
 
 ---
 
-### Bank Marketing Campaign Analysis
+Professional Experience
 
-**PostgreSQL**
+Panchayat Sahayak | Gram Panchayat, Uttar Pradesh
 
-Analyzed bank marketing campaign data using SQL to understand customer segments, campaign responses, contact efficiency, and behavioral patterns.
+September 2021 – Present
 
-**Focus:** Customer Segmentation | Campaign Analysis | SQL | Business Insights
-
-[View Project →](https://github.com/praveensaroj/bank-marketing-sql-analysis)
+- Processed 1,450+ caste, income and domicile certificate applications through UP eDistrict.
+- Supported government digital services and beneficiary verification.
+- Verified approximately 200 pension beneficiaries annually.
+- Maintained Panchayat records, registers and digital documentation.
+- Supported BLO/SIR voter verification and administrative reporting.
+- Received SDM appreciation for timely and quality election-related work.
 
 ---
 
-### Superstore Sales & Profitability Analysis
+Education
 
-**Excel | Power Query**
+B.Sc. Mathematics & Physics (Pursuing)
 
-Analyzed nearly 10,000 sales records to identify sales, profitability, discount, category, and regional performance patterns.
+Maharaja Suhel Dev University, Azamgarh
 
-**Focus:** Sales Analysis | Profitability | Discount Analysis | Regional Performance | Excel Dashboard
+Expected completion: 2027
 
-[View Project →](https://github.com/praveensaroj/superstore-sales-analysis)
+---
 
-## 📌 What I Work On
+Certification
 
-* Sales & Revenue Analysis
-* Customer Behavior Analysis
-* Customer Segmentation
-* Business Performance Analysis
-* KPI & Dashboard Development
-* Data Cleaning & Transformation
-* SQL Business Analysis
-* Exploratory Data Analysis
+Excel Mastery | SQL Mastery | Power BI Mastery | Python Mastery
 
-## 🎯 Currently
+Skill Course | 2026
 
-* Building practical data analytics projects
-* Improving Python and analytical thinking
-* Developing stronger business problem-solving skills
-* Looking for **entry-level Data Analyst / Business Analyst opportunities**
-* Open to **internships, apprenticeships, and freelance data analytics projects**
+---
 
-## 📫 Connect With Me
+Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/praveensaroj/?isSelfProfile=true)
+- LinkedIn: "Praveen Saroj" (https://www.linkedin.com/in/praveensaroj/)
+- GitHub: "github.com/praveensaroj" (https://github.com/praveensaroj)
+
+Open to entry-level analytics opportunities, internships and practical projects.
